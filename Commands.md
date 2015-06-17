@@ -1,7 +1,7 @@
 ##Commands for Benis Bot#
 ##General Commands##
 ###Voting###
-* **Woot** - bot dance/boogy/boogie/twerk/crank dat/fire
+* **Woot** - bot dance/boogy/boogie/twerk/crank dat/fire/get funky
 * **Meh**  - bot lame/poop/:poop:/meh
 
 ###Bot Information###
