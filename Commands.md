@@ -16,3 +16,6 @@
 * **:^)** - nice
 * **:eggplant:** - bot benis
 * **wew** - wew
+* **Random Marcel's Music Journal Link** - bot marcel
+* **honk honk** - bot chen
+* **You're covered** - Like a good neighbor
